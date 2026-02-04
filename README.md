@@ -1,4 +1,12 @@
-## Hi there 👋
+# HOLA, SOY LEO 👋
+> [!IMPORTANT]
+> Mi nombre completo es Leonardo Pichardo Gomez
+
+## Naci el 09 de Mayo de 2006
+- [ ] Tengo 17 años
+- [ ] Tengo 21 años
+- [x] Tengo 19 años
+### Soy estudiante de la carrera de mecatronica en la UPA
 
 <!--
 **up240515pgl/up240515pgl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
